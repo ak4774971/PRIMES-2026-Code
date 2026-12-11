@@ -6,4 +6,4 @@ psutil
 kaggle
 marimo
 
-# Optional GPU acceleration: see README.md under "GPU acceleration (CuPy)"
+# Optional GPU acceleration: see README.md under "Optional GPU acceleration (CuPy)"
